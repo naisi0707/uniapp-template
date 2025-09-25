@@ -1,0 +1,104 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# uni-app build output
+unpackage/
+dist/
+
+# Production build
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# uni-app specific
+# 支付宝小程序
+project.swan.json
+# 百度小程序
+project.tt.json
+# 字节跳动小程序
+project.tt.json
+# 飞书小程序
+project.tt.json
+# 快手小程序
+project.kwai.json
+# QQ小程序
+project.qq.json
+# 淘宝小程序
+project.taobao.json
+# 微信小程序
+project.wx.json
+
+# HBuilderX
+.hbuilderx/
+launch.json
+
+# 其他小程序平台
+# 快应用
+.quickapp/
+# 360小程序
+.project.360.json
+# 华为快应用
+.huawei/
+# 魅族快应用
+.meizu/
+
+# 支付宝小程序
+.mini-ide/
